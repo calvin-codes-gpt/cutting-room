@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["core", "ui", "review", "thumbs", "app", "agent"]
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+strip = true
+# "unwind" (not "abort"), so a failed background job does not take the window with it.
+panic = "unwind"
+
+# Fast enough to play video in debug builds too.
+[profile.dev.package."*"]
+opt-level = 2

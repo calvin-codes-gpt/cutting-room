@@ -1,0 +1,18 @@
+[package]
+name = "cr-core"
+version = "0.6.0"
+edition = "2021"
+description = "Cutting Room's engine: projects, settings, FFmpeg renders, Colab packs. No UI."
+license = "UNLICENSED"
+publish = false
+
+[lib]
+name = "cr_core"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+dirs = "6"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+tiny-skia = "0.12"
+rustybuzz = "0.20"

@@ -1,0 +1,19 @@
+[package]
+name = "cr-agent"
+version = "0.6.0"
+edition = "2021"
+description = "Cutting Room for agents: the editor's actions as commands and as an MCP server. No window."
+license = "UNLICENSED"
+publish = false
+
+[[bin]]
+name = "cutting-room-agent"
+path = "src/main.rs"
+
+[dependencies]
+cr-core = { path = "../core" }
+serde_json = { version = "1", features = ["preserve_order"] }
+tiny-skia = "0.12"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Security", "Win32_System_JobObjects", "Win32_System_Threading"] }

@@ -1,0 +1,16 @@
+# Rust build output
+target/
+**/*.rs.bk
+*.pdb
+*.exe
+
+# Local app/test outputs
+/exports/
+/.cache/
+*.log
+
+# Secrets / OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
